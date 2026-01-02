@@ -1,0 +1,21 @@
+{
+  "name": "modulo_3_2_3",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/leyenda92/devops-gitflow-release-workflow.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/leyenda92/devops-gitflow-release-workflow/issues"
+  },
+  "homepage": "https://github.com/leyenda92/devops-gitflow-release-workflow#readme"
+}
